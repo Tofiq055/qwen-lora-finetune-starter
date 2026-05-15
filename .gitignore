@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.Python
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.virtual_documents/
+
+# Model artifacts (don't commit large files)
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+lora_adapter/
+merged_model/
+checkpoints/
+runs/
+wandb/
+
+# Data (users bring their own)
+data/
+datasets/
+*.jsonl
+!examples/sample_dataset.jsonl
+
+# Environment
+.env
+.venv
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# HuggingFace cache
+.cache/
+huggingface/
