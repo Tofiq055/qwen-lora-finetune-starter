@@ -61,13 +61,14 @@ To use the GGUF in **Ollama**:
 
 ```bash
 # Download the GGUF locally
-huggingface-cli download your-username/your-model-name model_Q6_K.gguf --local-dir ./
+hf download your-username/your-model-name model_Q6_K.gguf --local-dir ./
 
 # Create an Ollama Modelfile
-cat > Modelfile <<EOF
+cat > Modelfile <<'EOF'
 FROM ./model_Q6_K.gguf
 PARAMETER temperature 0.7
-PARAMETER stop "<|im_end|>"   # ChatML — drop these for Alpaca
+# ChatML — drop these stop tokens for Alpaca
+PARAMETER stop "<|im_end|>"
 PARAMETER stop "<|im_start|>"
 SYSTEM "<paste your SYSTEM_PROMPT here>"
 EOF
